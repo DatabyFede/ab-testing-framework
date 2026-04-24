@@ -9,7 +9,7 @@ En mi experiencia trabajando con datos, uno de los pedidos más frecuentes era "
 
 Este framework cubre todo ese proceso, desde el diseño hasta el análisis, con una interfaz donde cualquier PM o analista puede usarlo sin tocar código.
 
-**[→ Probalo en vivo acá](#)** *(link disponible después del deploy)*
+**[→ Probalo en vivo acá](#)** *https://ab-testing-framework-694whjg3n9ihmrvfxsg7vc.streamlit.app/*
 
 ---
 
